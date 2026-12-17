@@ -42,16 +42,6 @@ checkpoint   -> save the last successfully loaded page
 
 ## Project Structure
 
-```text
-Python For DE/
-|-- data/
-|   |-- .env                # credentials (NOT committed to git)
-|   `-- checkpoint.json     # created automatically at runtime
-|-- pipeline.py             # the ETL script
-|-- requirements.txt
-|-- .gitignore
-`-- README.md
-```
 
 ## Setup
 
