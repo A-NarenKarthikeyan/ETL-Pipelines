@@ -136,6 +136,13 @@ To force a full fresh run, delete `data/checkpoint.json`.
 - Retry with exponential backoff and `Retry-After` handling
 - Unit tests with pytest
 - Split into modules (`extract.py`, `transform.py`, `load.py`) with a `main()`
+## Running the tests
+
+pip install -r requirements-dev.txt
+python -m pytest
+
+The tests use fakes for the API and the database, so they need no network,
+no PostgreSQL and no `.env`, and run in about a second.
 
 ## Author
 
